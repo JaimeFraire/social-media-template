@@ -1,0 +1,415 @@
+:root {
+  --blue: #2984d1;
+  --dark-blue: #1c69a8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: inter;
+}
+
+a,
+button {
+  cursor: pointer;
+}
+
+header {
+  width: 100%;
+  height: 48px;
+  padding-right: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--blue);
+}
+
+header #links-container {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  color: white;
+}
+
+header #links-container a {
+  cursor: pointer;
+}
+
+header .active-link {
+  height: 100%;
+  padding: 0 16px;
+  line-height: 48px;
+  background-color: var(--dark-blue);
+}
+
+header .active-link span {
+  margin-right: 12px;
+}
+
+#notifications-link {
+  position: relative;
+}
+
+#notifications-link span {
+  width: 24px;
+  height: 18px;
+  padding-left: 1px;
+  position: relative;
+  line-height: 18px;
+  top: -4px;
+  text-align: center;
+  position: absolute;
+  background-color: green;
+  border-radius: 50%;
+  font-size: 14px;
+}
+
+#user-image {
+  width: 32px;
+  height: 32px;
+}
+
+/* Main Container */
+main {
+  width: 80%;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: 1.5fr 2.5fr 1fr;
+  gap: 20px;
+}
+
+main section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.container {
+  padding: 16px;
+  border: 1px solid lightgray;
+  border-radius: 4px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px,
+    rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+
+#my-profile {
+  text-align: center;
+}
+
+#my-profile h2 {
+  margin-bottom: 12px;
+  font-weight: 300;
+}
+
+#my-profile img {
+  width: 96px;
+  height: 96px;
+}
+
+hr {
+  height: 1px;
+  margin: 12px 0;
+  border: 0.5px solid lightgray;
+}
+
+#info-container {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#info-container span {
+  margin-right: 20px;
+  color: var(--blue);
+}
+
+#my-container {
+  background-color: var(--blue);
+}
+
+#my-container a {
+  padding: 12px;
+  display: block;
+  color: white;
+}
+
+.section-title {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+#interests div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.interest-item {
+  padding: 0 8px;
+  font-size: 14px;
+}
+
+#interests div p:nth-child(1) {
+  background-color: #052f4a;
+  color: white;
+}
+
+#interests div p:nth-child(2) {
+  background-color: #024a70;
+  color: white;
+}
+
+#interests div p:nth-child(3) {
+  background-color: #10598a;
+  color: white;
+}
+
+#interests div p:nth-child(4) {
+  background-color: #1c69a8;
+  color: white;
+}
+
+#interests div p:nth-child(5) {
+  background-color: #2984d1;
+  color: white;
+}
+
+#interests div p:nth-child(6) {
+  background-color: #34a6f4;
+  color: black;
+}
+
+#interests div p:nth-child(7) {
+  background-color: #21bcff;
+  color: black;
+}
+
+#interests div p:nth-child(8) {
+  background-color: #74d4ff;
+  color: black;
+}
+
+#interests div p:nth-child(9) {
+  background-color: #b8e6fe;
+  color: black;
+}
+
+#interests div p:nth-child(10) {
+  background-color: #dff2fe;
+  color: black;
+}
+
+#interests div p:nth-child(11) {
+  background-color: #f0f9ff;
+  color: black;
+}
+
+#hey-container {
+  padding: 16px;
+  background-color: #74d4ff;
+  border: 1px solid lightgray;
+  border-radius: 4px;
+}
+
+.section-header {
+  position: relative;
+}
+
+.section-header button {
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  top: -16px;
+  right: -16px;
+  background-color: #b8e6fe;
+  border: none;
+}
+
+#hey-container #message {
+  font-size: 18px;
+}
+
+/* Main Section */
+#status-container p {
+  font-size: 14px;
+  color: gray;
+}
+
+#status-container form {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#status-container form input {
+  padding: 12px 12px;
+  border: 1px solid lightgray;
+}
+
+#status-container form button {
+  width: fit-content;
+  padding: 8px 12px;
+  background-color: var(--blue);
+  border: none;
+  color: white;
+}
+
+#status-container form button span {
+  margin-right: 8px;
+}
+
+/* POSTS */
+.post-header {
+  margin-bottom: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.post-header div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.post-header img {
+  width: 64px;
+  height: 64px;
+}
+
+.post-header div p {
+  font-size: 20px;
+}
+
+.time-ago {
+  font-size: 14px;
+  color: gray;
+}
+
+.content {
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.multi-images {
+  margin-top: 12px;
+  display: flex;
+  gap: 12px;
+}
+
+.multi-images img {
+  width: 50%;
+  object-fit: cover;
+}
+
+.button-container {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+}
+
+.button-container button {
+  padding: 8px 12px;
+  background-color: var(--blue);
+  border: none;
+  color: white;
+}
+
+.button-container button span {
+  margin-right: 8px;
+}
+
+.unique-image img {
+  margin-top: 16px;
+  width: 100%;
+}
+
+/* Right section */
+#upcoming-events {
+  text-align: center;
+}
+
+#upcoming-events img {
+  width: 100%;
+  margin: 12px 0;
+  height: auto;
+}
+
+#event-name {
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+#event-date {
+  margin-bottom: 12px;
+}
+
+#upcoming-events button {
+  width: 100%;
+  height: 32px;
+  background-color: #dff2fe;
+  border: none;
+  font-size: 16px;
+}
+
+/* Friend Requests */
+#friend-requests {
+  text-align: center;
+}
+
+#friend-requests img {
+  width: 50%;
+  margin: 12px 0 4px 0;
+}
+
+#friend-requests div {
+  margin-top: 8px;
+  display: flex;
+}
+
+#friend-requests div button {
+  width: 100%;
+  height: 32px;
+  border: none;
+  color: white;
+}
+
+#accept-button {
+  background-color: #b9f8cf;
+}
+
+#decline-button {
+  background-color: #ffa2a2;
+}
+
+/* ADS */
+#ads {
+  height: 100px;
+  line-height: 70px;
+  text-align: center;
+  font-size: 20px;
+}
+
+/* BUGS */
+#bugs {
+  height: 100px;
+  line-height: 70px;
+  text-align: center;
+  font-size: 20px;
+}
+
+/* Footer */
+footer {
+  margin-top: 24px;
+  padding: 16px;
+  background-color: var(--blue);
+  color: white;
+}
